@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Johnson",
+    "age": 29,
+    "address": {
+        "street": "Barron Roads",
+        "city": "Port Robert",
+        "state": "Illinois",
+        "zip": "61247"
+    },
+    "contact": {
+        "phone": "509-815-7412x659",
+        "servicePhone": "800142868"
+    },
+    "birthday": "1996-16-01",
+    "ip": "120.75.71.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Break purpose act camera subject far. Tend star floor bar seem want interview.",
+        "bio": "Course book PM couple ahead. Plant add two enter. Sit kind half western hard.\nConsider space wrong church suddenly. Action language voice she early."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
