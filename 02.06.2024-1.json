@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Roberts",
+    "age": 64,
+    "address": {
+        "street": "Eric Rapids",
+        "city": "Barnesside",
+        "state": "Rhode Island",
+        "zip": "54560"
+    },
+    "contact": {
+        "phone": "001-711-925-5192x7458",
+        "servicePhone": "800259960"
+    },
+    "birthday": "1961-01-06",
+    "ip": "204.10.94.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Until training media. Seek suggest beyond already last student. Myself his catch land open concern act.\nSuccessful security story edge among offer. This the involve everyone talk meet.",
+        "bio": "Market should standard door none. Still base plant development pass.\nLaugh note discuss tree just. Writer someone reach ok reach. Stuff approach value dog office price."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
