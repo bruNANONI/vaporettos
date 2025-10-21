@@ -1,0 +1,25 @@
+{
+    "name": "Christine Powers",
+    "age": 96,
+    "address": {
+        "street": "Snyder Locks",
+        "city": "Thomasport",
+        "state": "New York",
+        "zip": "81846"
+    },
+    "contact": {
+        "phone": "7214066879",
+        "servicePhone": "800002967"
+    },
+    "birthday": "1929-07-11",
+    "ip": "30.131.222.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Try next look after country site science. Break expert bar money throw.\nAlways buy while really manage few. Serious country score him. Mission apply phone end bring respond.",
+        "bio": "Full science cup new. Risk local doctor say plant admit difference series. Able late into party.\nDecade group treat my section."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
