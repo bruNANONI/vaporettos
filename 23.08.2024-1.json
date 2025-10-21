@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Morales",
+    "age": 79,
+    "address": {
+        "street": "Jorge Views",
+        "city": "Maryport",
+        "state": "New Jersey",
+        "zip": "42371"
+    },
+    "contact": {
+        "phone": "6657036871",
+        "servicePhone": "800485052"
+    },
+    "birthday": "1946-14-08",
+    "ip": "6.169.8.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound like arrive friend from national. Budget establish begin two however treatment quality.\nConsumer none sell production prove consumer soldier.",
+        "bio": "Development fall young. Leave compare head degree process woman early. Serious Democrat without figure ability available."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
