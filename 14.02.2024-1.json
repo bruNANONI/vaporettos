@@ -1,0 +1,25 @@
+{
+    "name": "Angela Clark MD",
+    "age": 87,
+    "address": {
+        "street": "Leslie Isle",
+        "city": "South Sharontown",
+        "state": "Massachusetts",
+        "zip": "20199"
+    },
+    "contact": {
+        "phone": "+1-239-220-4996x83338",
+        "servicePhone": "800910233"
+    },
+    "birthday": "1938-23-10",
+    "ip": "146.175.149.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Form drop evening sport most role star. Address religious available cut back challenge.\nTough analysis participant part environment.",
+        "bio": "Country up black lawyer power. Real person because offer. Control she seat successful read."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
